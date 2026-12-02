@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paw Paradise | Pet Grooming Centre</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">🐾 Paw Paradise</h2>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#booking" class="nav-btn">Book Appointment</a>
+
+            <div class="menu-icon" onclick="toggleMenu()">☰</div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="tagline">LOVE • CARE • GROOMING</span>
+            <h1>Because Your Pet Deserves The Best!</h1>
+            <p>
+                Professional pet grooming, bathing and styling
+                services to keep your furry friends happy,
+                healthy and beautiful.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#booking" class="primary-btn">Book Now</a>
+                <a href="#services" class="secondary-btn">Explore Services</a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?w=800"
+                 alt="Cute dog at a grooming centre">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=800"
+                 alt="Happy dogs">
+        </div>
+
+        <div class="about-content">
+            <span class="tagline">ABOUT PAW PARADISE</span>
+            <h2>More Than Grooming, It's Love & Care.</h2>
+            <p>
+                At Paw Paradise, we believe every pet deserves
+                special attention. Our experienced grooming
+                team provides a comfortable and friendly
+                environment for your furry companions.
+            </p>
+
+            <div class="features">
+                <p>✔ Professional Groomers</p>
+                <p>✔ Pet-Friendly Products</p>
+                <p>✔ Hygienic Environment</p>
+                <p>✔ Individual Attention</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="services">
+        <div class="section-heading">
+            <span class="tagline">WHAT WE OFFER</span>
+            <h2>Our Grooming Services</h2>
+            <p>Everything your pet needs to look and feel amazing.</p>
+        </div>
+
+        <div class="service-container">
+
+            <div class="service-card">
+                <div class="service-icon">🛁</div>
+                <h3>Premium Bath</h3>
+                <p>Gentle bathing with pet-friendly shampoos and conditioners.</p>
+                <h4>Starting ₹499</h4>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">✂️</div>
+                <h3>Hair Trimming</h3>
+                <p>Professional haircut and styling for your furry friends.</p>
+                <h4>Starting ₹699</h4>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🐾</div>
+                <h3>Nail Clipping</h3>
+                <p>Safe nail trimming and paw care for comfortable movement.</p>
+                <h4>Starting ₹199</h4>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🧴</div>
+                <h3>Full Grooming</h3>
+                <p>Complete grooming package including bath, haircut and styling.</p>
+                <h4>Starting ₹999</h4>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery" id="gallery">
+        <div class="section-heading">
+            <span class="tagline">OUR HAPPY CLIENTS</span>
+            <h2>Cutest Transformations</h2>
+        </div>
+
+        <div class="gallery-container">
+            <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=600" alt="Golden retriever">
+            <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?w=600" alt="Cute dog">
+            <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?w=600" alt="Happy pet">
+        </div>
+    </section>
+
+    <!-- Booking -->
+    <section class="booking" id="booking">
+        <div class="section-heading">
+            <span class="tagline">LET'S GET STARTED</span>
+            <h2>Book Your Pet's Appointment</h2>
+            <p>Give your furry friend the care they deserve.</p>
+        </div>
+
+        <form id="bookingForm">
+            <input type="text" id="ownerName" placeholder="Your Name" required>
+
+            <input type="text" id="petName" placeholder="Pet's Name" required>
+
+            <select id="petType" required>
+                <option value="">Select Pet Type</option>
+                <option>Dog</option>
+                <option>Cat</option>
+                <option>Other</option>
+            </select>
+
+            <select id="service" required>
+                <option value="">Choose a Service</option>
+                <option>Premium Bath</option>
+                <option>Hair Trimming</option>
+                <option>Nail Clipping</option>
+                <option>Full Grooming</option>
+            </select>
+
+            <input type="date" id="date" required>
+
+            <input type="tel" id="phone" placeholder="Phone Number" required>
+
+            <button type="submit">Confirm Booking</button>
+        </form>
+
+        <p id="message"></p>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <h2>🐾 Paw Paradise</h2>
+        <p>Where every pet gets a little extra love!</p>
+
+        <div class="footer-details">
+            <p>📍 Your City, Kerala</p>
+            <p>📞 +91 98765 43210</p>
+            <p>✉️ pawparadise@gmail.com</p>
+        </div>
+
+        <p class="copyright">
+            © 2026 Paw Paradise. All Rights Reserved.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
